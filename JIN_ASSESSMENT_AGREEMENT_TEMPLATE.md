@@ -68,7 +68,6 @@
   所在地：神奈川県横浜市神奈川区西寺尾2丁目7番7号  
   法人名：一般社団法人JIN-ORDER（法人番号：`7020005017485`）  
   代表者：代表理事（Founder & Chief Architect） 正野 貴司  印  
-  契約・知財審査専決窓口：最高財務責任者（Co-Founder & CFO） 正野 美代  
   公式連絡先：`jin.reparation.cfo@gmail.com`
 
 - **乙（導入検討者）**:  
