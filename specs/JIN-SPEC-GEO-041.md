@@ -8,7 +8,7 @@
 - **Rights Holder:** 一般社団法人JIN-ORDER（General Incorporated Association JIN-ORDER / 法人番号: `7020005017485`）
 - **Founder & Chief Architect:** Takashi Masano（正野 貴司）
 - **Co-Founder & CFO (Licensing):** Miyo Masano（正野 美代 / `jin.reparation.cfo@gmail.com`）
-- **Prior Art Anchors:** CERN Zenodo Concept DOI `10.5281/zenodo.22958158` (Latest: `10.5281/zenodo.24423495`) / UN Partner Portal ID `64636` / WIPO GREEN Submission Pending
+- **Prior Art Anchors:** CERN Zenodo Concept DOI `10.5281/zenodo.22958158` (Latest: `10.5281/zenodo.24758934`) / UN Partner Portal ID `64636` / WIPO GREEN Submission Pending
 - **Integrated JIN-OS Modules:** `JIN-SPEC-GEO-020` / `JIN-SPEC-GEO-036` / `JIN-SPEC-CIV-032` / `JIN-SPEC-IND-015`
 
 ---
