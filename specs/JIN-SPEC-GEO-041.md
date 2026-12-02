@@ -48,7 +48,7 @@ $$\text{Mg(OH)}_2 + \text{CO}_2\text{(aq)} \longrightarrow \text{MgCO}_3\text{(s
 
 ## 3. 4層統合システム・アーキテクチャ（4-Layer Integrated Architecture）
 
-![4層統合システム](../assets/JIN-SPEC-GEO-041.jpg)
+![4層統合システム](./assets/JIN-SPEC-GEO-041.jpg)
 
 ```text
 [Layer 4: オンサイト産業・エネルギー直結層]  <-- JIN-SPEC-IND-015
