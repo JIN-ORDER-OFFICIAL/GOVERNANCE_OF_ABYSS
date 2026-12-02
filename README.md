@@ -2,7 +2,7 @@
 ## JIN-ORDER MASTER REPOSITORY: THE GLOBAL OS REBOOT & HUMAN REBIRTH
 
 <!-- 国際識別子・世界魚拓 鉄壁防壁ヘッダー -->
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24423495.svg)](https://doi.org/10.5281/zenodo.24423495)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24758934.svg)](https://doi.org/10.5281/zenodo.24758934)
 [![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.22958158-blue)](https://doi.org/10.5281/zenodo.22958158)
 [![Archive.today](https://img.shields.io/badge/Archive.today-KImB7-success?logo=archive.today)](https://archive.li/KImB7)
 [![Software Heritage](https://img.shields.io/badge/SWH-Archived-red)](https://web.archive.org/web/20261122002659/https://github.com/JIN-ORDER-OFFICIAL/GOVERNANCE_OF_ABYSS)
@@ -12,7 +12,7 @@
 🏛️ **【先行技術防壁・多重世界台帳】**
 - **公的法人格（日本国法務省・国税庁）**: **一般社団法人JIN-ORDER（General Incorporated Association JIN-ORDER）** — 2026年11月5日 設立登記申請受理 ／ **2026年11月20日 横浜地方法務局 設立登記完了・国税庁 法人番号公表済（法人番号：`7020005017485` ／ 本店：神奈川県横浜市神奈川区西寺尾2丁目7番7号）**
 - **WIPO GREEN (国連世界知的所有権機関)**: [国際持続可能技術台帳 登録確定済 (全34技術群 IDs: 179871 / 179878 / 179879 / 179880 / 179881 / 179882 / 179883 / 179884 / 179886 / 179888 / 179896 / 179898 / 179899 / 179900 / 179901 / 179936 / 179959 / 179960 / 179961 / 179963 / 179964 / 179966 / 179967 / 179968 / 179970 / 179971 / 179972 / 179973 / 179974 / 179978 / 180049 / 180050 / 180051 / 180061 ＋ SPEC-041 ＆ SPEC-040 ＆ SPEC-039 Prior Art ＆ SPEC-036 V2.0 ＆ SPEC-033 V12.3 統合)](https://wipogreen.wipo.int/wipogreen-database/articles/180061)
-- **CERN Zenodo (国際DOI)**: 永久研究識別子取得済（Latest Release DOI: [10.5281/zenodo.24423495](https://doi.org/10.5281/zenodo.24423495) / Master Concept DOI: [10.5281/zenodo.22958158](https://doi.org/10.5281/zenodo.22958158)）
+- **CERN Zenodo (国際DOI)**: 永久研究識別子取得済（Latest Release DOI: [10.5281/zenodo.24758934](https://doi.org/10.5281/zenodo.24758934) / Master Concept DOI: [10.5281/zenodo.22958158](https://doi.org/10.5281/zenodo.22958158)）
 - **Wayback Machine**: [2026-11-22 確定公知タイムスタンプ](https://web.archive.org/web/20261122002659/https://github.com/JIN-ORDER-OFFICIAL/GOVERNANCE_OF_ABYSS)
 - **Archive.today**: [2026-11-22 独立魚拓確定版 (ID:KImB7)](https://archive.li/KImB7)
 - **Software Heritage**: ユネスコ公認デジタル遺産台帳登録済
@@ -46,7 +46,7 @@
 
 2026年11月20日、**一般社団法人JIN-ORDER（General Incorporated Association JIN-ORDER）** は法務省横浜地方法務局における設立登記手続きを正式に完了し、国税庁より法人番号（**`7020005017485`**）が指定・公表されました。  
 また2026年10月〜12月の国際動向（IMF・IRENA・UN DESA各報告書、UKAEA/General Fusion社LM26実証、米各地でのメガAIデータセンター新設凍結可決、国内外での天然水素・刺激型地質水素開発の本格化等）は、本リポジトリ『GOVERNANCE_OF_ABYSS』が先行構築・公知登録してきた**全44大正典仕様書（WIPO GREEN 34技術群＋SPEC-039・SPEC-040・SPEC-041・Zenodo DOI）**の設計思想の妥当性を裏付けています。  
-これを受け、本リポジトリは**V13.7 アップデート**として、従来のModule A〜Fに加え、超苦鉄質岩の蛇紋岩化反応と$\text{CO}_2$永久鉱物固定（自己修復$\text{MgCO}_3$帽岩）・非破砕「地殻鍼治療」・オンサイト水素製鉄を単一閉ループ統合した「**地殻調和型・刺激天然水素リアクター＆CO2鉱物固定統合プロトコル JIN-SPEC-GEO-041（Module G）**」をマスター体系へ正式批准します。
+これを受け、本リポジトリは**V13.9 アップデート**として、従来のModule A〜Fに加え、超苦鉄質岩の蛇紋岩化反応と$\text{CO}_2$永久鉱物固定（自己修復$\text{MgCO}_3$帽岩）・非破砕「地殻鍼治療」・オンサイト水素製鉄を単一閉ループ統合した「**地殻調和型・刺激天然水素リアクター＆CO2鉱物固定統合プロトコル JIN-SPEC-GEO-041（Module G）**」をマスター体系へ正式批准します。
 
 <div align="center">
   <a href="./specs/JIN-SPEC-GEO-041.md">
