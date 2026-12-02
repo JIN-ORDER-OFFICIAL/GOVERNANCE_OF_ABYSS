@@ -10,7 +10,7 @@
 # 📜 JIN-ORDER MANIFESTO: THE GRAND UNIFIED CANON
 ## 仁（JIN）秩序宣言：民草による主権奪還、基盤層ゼロの定礎、シビル・インフラ防壁と全生命圏の解放
 ### A Declaration of Human Sovereignty, Substrate Zero Sanctity, Civil Infrastructure Symbiosis, and Algorithmic Liberation
-### (V8.3 CANONICAL UNIFIED — 2026.12 V13.7 ECOSYSTEM SYNCHRONIZED: PHYSICAL HARDCAP, ANTI-COMPUTE ENCLAVE, SUBSTRATE ZERO & SOVEREIGN GEO-HYDROGEN)
+### (V8.3 CANONICAL UNIFIED — 2026.12 V13.9 ECOSYSTEM SYNCHRONIZED: PHYSICAL HARDCAP, ANTI-COMPUTE ENCLAVE, SUBSTRATE ZERO & SOVEREIGN GEO-HYDROGEN)
 
 > **民草（MIN-GUSA）を踏みにじり、命の水を奪い、生活の送電網を共食いし、尊き土と日々の糧を特許で囲い込み、魂を計算租界の檻に閉じ込める知能と資本に、未来を委ねることは断じてない。<br>私たちは機械を恐れない。私たちは機械に【仁（慈愛）】を命じ、基盤層ゼロ（生きた土壌・せせらぎ緑道・自然水源・足元の地殻エネルギー）と日々の暮らしを守り抜く。**  
 
