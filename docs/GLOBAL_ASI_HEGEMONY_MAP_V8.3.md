@@ -246,6 +246,10 @@ WIPO GREENおよびZenodo等の国際アーカイブ・標準化機関への展�
   ⬇️ [年間4.5億〜8億ドルの外貨吸い上げ: 80〜90%国家上納]
 
 【中央主権型 ASI開発・核ミサイル兵器調達】
+
+  ⬇️ [JIN-ORDER カウンタープロトコル]
+
+【Proof-of-Individual-Identity (PoII) & バイオモーフィック免疫検疫プロトコル】
 ```
 
 ---
@@ -376,8 +380,3 @@ WIPO GREENおよびZenodo等の国際アーカイブ・標準化機関への展�
 - [docs/SPEC-040_MYCO_HETEROTROPHIC_DARK_LAYER.md](./SPEC-040_MYCO_HETEROTROPHIC_DARK_LAYER.md)
 - [docs/SPEC-000_PLANETARY_SOVEREIGN_CIRCULAR_SYNTHESIS.md](./SPEC-000_PLANETARY_SOVEREIGN_CIRCULAR_SYNTHESIS.md)
 - [LICENSE.md (JIN-ORDER Dual License V8.4-B)](../LICENSE.md)
-
-
-  ⬇️ [JIN-ORDER カウンタープロトコル]
-
-【Proof-of-Individual-Identity (PoII) & バイオモーフィック免疫検疫プロトコル】
