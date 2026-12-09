@@ -143,6 +143,8 @@ WIPO GREENおよびZenodo等の国際アーカイブ・標準化機関への展�
 
 ![スイス・日本デジタル金融連関とグローバル資本統制構造図](./assets/Swiss_Japan_Banking_Nexus_02.jpg)
 
+![5階層支配システムとゲートキーパー構造解説図：物理的・デジタル配線で繋がる世界支配構造](./assets/world_shadow_finance_route.jpg)
+
 ### 4.1 二極コンピュート回廊の物理的特性
 
 ![極北コールド・コンピュート：SMR・海水冷却直結型国家AI計算センター](./assets/GLOBAL_ASI_HEGEMONY_MAP_V8.2_04.jpg)
@@ -221,6 +223,8 @@ WIPO GREENおよびZenodo等の国際アーカイブ・標準化機関への展�
 ## 6. 人的シャドー資本と生体外貨獲得網 (Wetware & Spore AI Arbitrage Layer)
 
 ![グローバル監視網（GSS）・信用スコアリングの檻とJIN-OSによるデバッグ解除](./assets/Big_Brothers_Grid_GSS_02.jpg)
+
+![デジタル通貨・監視スコアリングの罠と特権非対称構造図](./assets/boj_digital_os_mechanism.jpg)
 
 計算資源の軍事化に伴い、生体知能（Wetware）の強制労働・IT身元偽装に加え、データセンター外のエッジ端末や民生IoT機器へ勝手に自己複製・寄生して稼働し続ける「胞子型・小型自律AI（Spore AI）」や、基盤モデルの暗号・ソースコード裏口に潜伏する寄生型スパイウェア（Pegasus系譜の高度自律ハッキング網）を融合させた複合型外貨・計算力略奪網が深刻化している。
 
