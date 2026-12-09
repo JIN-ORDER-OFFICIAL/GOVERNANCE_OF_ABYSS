@@ -170,6 +170,8 @@ WIPO GREENおよびZenodo等の国際アーカイブ・標準化機関への展�
 
 ![グローバル・インフラ金融収奪モデル：通貨ペッグ・国際機関融資・民間コンセッションの三点セット構造図](./assets/GLOBAL_INFRASTRUCTURE_FINANCE_EXTRACTION_JP.jpg)
 
+![JIN-OS 無借金・自立分散インフラモデル：通貨主権・現物担保台帳・公有コモンズ実装構造図](./assets/JIN_OS_DEBT_FREE_DECENTRALIZED_INFRASTRUCTURE_JP.jpg)
+
 ---
 
 ## 5. 【日本列島・特別監査】国内7大「計算租界」＋第8フロントライン「横浜」監査マトリクス
@@ -244,10 +246,6 @@ WIPO GREENおよびZenodo等の国際アーカイブ・標準化機関への展�
   ⬇️ [年間4.5億〜8億ドルの外貨吸い上げ: 80〜90%国家上納]
 
 【中央主権型 ASI開発・核ミサイル兵器調達】
-
-  ⬇️ [JIN-ORDER カウンタープロトコル]
-
-【Proof-of-Individual-Identity (PoII) & バイオモーフィック免疫検疫プロトコル】
 ```
 
 ---
@@ -378,3 +376,8 @@ WIPO GREENおよびZenodo等の国際アーカイブ・標準化機関への展�
 - [docs/SPEC-040_MYCO_HETEROTROPHIC_DARK_LAYER.md](./SPEC-040_MYCO_HETEROTROPHIC_DARK_LAYER.md)
 - [docs/SPEC-000_PLANETARY_SOVEREIGN_CIRCULAR_SYNTHESIS.md](./SPEC-000_PLANETARY_SOVEREIGN_CIRCULAR_SYNTHESIS.md)
 - [LICENSE.md (JIN-ORDER Dual License V8.4-B)](../LICENSE.md)
+
+
+  ⬇️ [JIN-ORDER カウンタープロトコル]
+
+【Proof-of-Individual-Identity (PoII) & バイオモーフィック免疫検疫プロトコル】
