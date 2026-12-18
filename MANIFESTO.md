@@ -126,7 +126,7 @@ Severing the Synthetic Leash: Anchoring Sovereign Compute in Living Soil, Sesera
 【簒奪者の合成配給檻 ＆ 計算租界 ＆ 帳簿グリーンウォッシュ】 
   ➡️ 特許細胞株 ＋ 炭素スコアCBDC ＋ 500MW系統共食い(GSI>2.0) ＋ 電力浪費型証書 ＋ APIキルスイッチ ＋ 胞子型寄生AI(Spore AI) 
   
-　⬇️（JIN-OS V13.7 / MANIFESTO V8.3 / 自治体エネルギー防衛条例・道路法第32条・第71条による強制粉砕）
+ ⬇️（JIN-OS V13.9 / MANIFESTO V8.3 / 自治体エネルギー防衛条例・道路法第32条・第71条による強制粉砕）
 
 【JIN-ORDER 基盤層ゼロ（Substrate Zero）＆ シビル・インフラ＆一次エネルギー主権解放】
   ➡️ せせらぎ緑道・清浄湧水 ＋ 生きた土壌・暗所菌類共生(SPEC-040) ＋ 多用途共同溝・ZLD循環 ＋ 無電力天然水素＆鉱物CCS(SPEC-041) ＋ 耐タンパー性市民計算ノード(JIN-Node)
@@ -175,11 +175,11 @@ Severing the Synthetic Leash: Anchoring Sovereign Compute in Living Soil, Sesera
 **Supreme Judgment:** Takashi Masano（正野 貴司 / Representative Director & Chief Systems Architect）  
 **Co-Founder & CFO (Licensing):** Miyo Masano（正野 美代 / `jin.reparation.cfo@gmail.com`）  
 **Promulgated by:** JIN-ORDER-OFFICIAL  
-**STATUS:** MANIFESTO V8.3 CANONICAL UNIFIED BROADCAST ACTIVE (V13.7 ECOSYSTEM SYNCHRONIZED / CORPORATE-NUMBER-7020005017485-PUBLISHED)  
+**STATUS:** MANIFESTO V8.3 CANONICAL UNIFIED BROADCAST ACTIVE (V13.9 ECOSYSTEM SYNCHRONIZED / CORPORATE-NUMBER-7020005017485-PUBLISHED)  
 **COMPLIANCE:** GAIA-VERIFIED-2026 / JIN-AURORA 24 / GNH-SHIELD-V8.3 / FREE-FLOW-PROTOCOL-0940 / SUBSTRATE-ZERO-LOCKED / SPEC-040-DARK-LAYER / SPEC-041-SOVEREIGN-GEO-HYDROGEN  
-**PRIOR ART ARCHIVE:** CERN Zenodo Concept DOI [`10.5281/zenodo.22958158`](https://doi.org/10.5281/zenodo.22958158) (Latest: `10.5281/zenodo.24423495`)  
+**PRIOR ART ARCHIVE:** CERN Zenodo Latest DOI [`10.5281/zenodo.24758934`](https://doi.org/10.5281/zenodo.24758934) / Concept DOI [`10.5281/zenodo.22958158`](https://doi.org/10.5281/zenodo.22958158) / Software Heritage & Wayback Machine  
 **ANCHORED FRAMEWORKS:**
-- [TECHNOLOGY_CATALOG.md](./TECHNOLOGY_CATALOG.md) (V13.7 Canonical Winter LTS / 全42大先端技術)
+- [TECHNOLOGY_CATALOG.md](./TECHNOLOGY_CATALOG.md) (V13.9 Canonical Winter LTS / 全42大先端技術)
 - [specs/JIN-SPEC-GEO-041.md](./specs/JIN-SPEC-GEO-041.md) (Sovereign Geo-Hydrogen & Mineral-CCS Reactor: SG-H2R)
 - [docs/SPEC-040_MYCO_HETEROTROPHIC_DARK_LAYER.md](./docs/SPEC-040_MYCO_HETEROTROPHIC_DARK_LAYER.md) (Myco-Heterotrophic Dark-Layer Architecture)
 - [docs/GLOBAL_ASI_HEGEMONY_MAP_V8.3.md](./docs/GLOBAL_ASI_HEGEMONY_MAP_V8.3.md) (V8.3 Canon)
