@@ -4,16 +4,16 @@
 - **策定・執行主体:** 一般社団法人JIN-ORDER 監察監査部 ／ 最高財務責任者（CFO）専決窓口  
 - **法人番号（Corporate Number, Japan）:** `7020005017485`（令和8年11月20日 横浜地方法務局 設立登記完了・国税庁公表済）  
 - **主たる事務所:** 神奈川県横浜市神奈川区西寺尾2丁目7番7号  
-- **関連規約:** [JIN-ORDER Dual License V8.4-B (Rev. 2026.11.22 / Canonical Substrate Zero, Anti-Compute Enclave, Anti-Proxy & Anti-Laundering Edition)](../../LICENSE.md)  
-- **対象仕様:** 全43大正典仕様書（`SPEC-000`〜`SPEC-040`, `ANNEX-SPEC-027/028`, `SPEC-CCNP-088`, `SPEC-999`, `JIN-DOC-2026-SPACE`, `JIN-DOC-2026-DISARM`, `JIN-SPEC-2026-001`〜`005`, `JIN_WATER_INFRASTRUCTURE`, `MUNICIPAL_ENERGY_DEFENSE_ORDINANCE_2026`, `GLOBAL_ASI_HEGEMONY_MAP_V8.3`, `JIN_FRONTIER_LAW`, `MANIFESTO`, `CONSTITUTION` 等）  
-- **公認多重台帳:** 国連WIPO GREEN登録（全34先端技術群 IDs: `179871`〜`180061` ＋ `SPEC-039`・`SPEC-040` 公知仕様）, CERN Zenodo（Latest DOI: `10.5281/zenodo.24423495` / Master Concept DOI: `10.5281/zenodo.22958158` / Portal DOI: `10.5281/zenodo.22959426`）, Software Heritage, Archive.today, Wayback Machine  
+- **関連規約:** [JIN-ORDER Dual License V8.4-B (Rev. 2026.12.19 / Canonical Substrate Zero, Anti-Compute Enclave, Anti-Proxy & Anti-Laundering Edition)](../../LICENSE.md)  
+- **対象仕様:** 全44大正典仕様書（`SPEC-000`〜`SPEC-041`, `JIN-SPEC-GEO-041`, `ANNEX-SPEC-027/028`, `SPEC-CCNP-088`, `SPEC-999`, `JIN-DOC-2026-SPACE`, `JIN-DOC-2026-DISARM`, `JIN-SPEC-2026-001`〜`005`, `JIN_WATER_INFRASTRUCTURE`, `MUNICIPAL_ENERGY_DEFENSE_ORDINANCE_2026`, `GLOBAL_ASI_HEGEMONY_MAP_V8.3`, `JIN_FRONTIER_LAW`, `MANIFESTO`, `CONSTITUTION` 等）  
+- **公認多重台帳:** CERN Zenodo（全44大正典仕様書 永久公知アーカイブ / Latest DOI: `10.5281/zenodo.24758934` / Master Concept DOI: `10.5281/zenodo.22958158` / Portal DOI: `10.5281/zenodo.22959426`）, Software Heritage（ユネスコ公認デジタル遺産台帳）, Archive.today, Wayback Machine  
 
 本方針は、当法人が公開する先行技術、公共設計資産、都市インフラ連携プロトコル、および越境中立モデル（JIN-ORDER体系）が、出所を偽った政策ロンダリング、**個人名義や学術研究を装った行政・企業による代理利用（Pseudo-Individual / Proxy Laundering）**、受託コンサルタントによる成果物偽装、事業評価・合意形成の偽装、官民利益相反による公金中抜き、物理インフラへの過負荷外部化（計算租界化）、または一方的アクセス遮断（APIキルスイッチ）に晒された場合における、具体的な調査・追及・法的執行手続きを定めたものです。
 
 ---
 
 ## 1. 先行技術防壁（Prior Art）の行使
-当法人の公開資産は、GitHubの確定コミットログに加え、国連WIPO GREEN公式台帳（全34技術群）、CERN Zenodo（最新DOI: `10.5281/zenodo.24423495`）、ユネスコ公認Software Heritage、および世界魚拓（Archive.today / Wayback Machine）による多重の確定タイムスタンプを有しています。  
+当法人の公開資産は、GitHubの確定コミットログに加え、CERN Zenodo（最新DOI: `10.5281/zenodo.24758934` / Concept DOI: `10.5281/zenodo.22958158`）、ユネスコ公認Software Heritage、および世界魚拓（Archive.today / Wayback Machine）による多重の確定タイムスタンプを有しています。  
 第三者（**企業・行政関係者が個人名義を用いて行うダミー出願を含む**）による無断の特許出願・実用新案登録・意匠登録・規格独占が確認された場合、特許法に基づき以下の措置を機械的かつ迅速に執行します。
 
 - 特許庁審査官に対する「刊行物等提出書（特許法施行規則第13条の2に基づく情報提供）」の即時提出
@@ -25,7 +25,7 @@
 ## 2. 政策ロンダリング・仕様書剽窃・個人名義代理利用への調査手順
 
 ### 2.1. 行政・受託コンサルタント等による仕様書剽窃・政策ロンダリング調査
-国、地方自治体（各局・港湾/土木/環境部局・出先機関・外郭団体・第三セクターを含む）、シンクタンク、建設コンサルタント、ITベンダー等が、当法人の仕様・文章・図表・数値基準と実質的一体性を有する施策・モデル（下水熱ZLD回収、常温ジオポリマー固化、トレンチレス更生工法、脳型半導体地下動脈冷却、動的霞堤、無散水消雪、生体防潮リーフ、暗所菌類共生アーキテクチャ等）を、出所を隠蔽して公的予算や成果物として公表・実装した疑いがある場合、以下の行政法規および著作権法に基づく調査を行います。
+国、地方自治体（各局・港湾/土木/環境部局・出先機関・外郭団体・第三セクターを含む）、シンクタンク、建設コンサルタント、ITベンダー等が、当法人の仕様・文章・図表・数値基準と実質的一体性を有する施策・モデル（下水熱ZLD回収、常温ジオポリマー固化、トレンチレス更生工法、脳型半導体地下動脈冷却、動的霞堤、無散水消雪、生体防潮リーフ、暗所菌類共生アーキテクチャ、刺激天然水素＆鉱物CCSプロトコル等）を、出所を隠蔽して公的予算や成果物として公表・実装した疑いがある場合、以下の行政法規および著作権法に基づく調査を行います。
 
 1. **公文書開示請求（情報公開制度の活用）：**  
    当該施策・実証事業の策定経緯、起案決裁文書、有識者会議議事録、受託民間企業・外郭団体との仕様書・契約書・納品成果物・設計積算書の開示を請求し、参照元データおよび翻案・流用の痕跡を法的に特定します。
@@ -94,7 +94,7 @@
 是正勧告に対して真摯な対応がなされず、意図的な出所隠蔽、個人名義による代理利用、合意形成ロンダリング、公金中抜き、または人道通信の遮断が継続されたと客観的に判断される場合、当法人は公共の利害に関する事実の周知および権利保全の公益目的のもと、以下の措置へ移行します。
 
 - **客観的証拠に基づく監査レポートの公開：**  
-   公文書開示により取得した一次資料、確定タイムスタンプ（WIPO GREEN / CERN Zenodo / 魚拓）、インフラ負荷データ、およびJIN-ORDER先行技術との技術対照表に基づき、真実性・相当性が裏付けられた客観的事実関係を当法人公式リポジトリおよび公式広報窓口にて公開します。
+   公文書開示により取得した一次資料、確定タイムスタンプ（CERN Zenodo / Software Heritage / 魚拓）、インフラ負荷データ、およびJIN-ORDER先行技術との技術対照表に基づき、真実性・相当性が裏付けられた客観的事実関係を当法人公式リポジトリおよび公式広報窓口にて公開します。
 - **司法手続きへの移行：**  
    横浜地方裁判所（専属的合意管轄）への著作権侵害差止請求・損害賠償請求、不当利得返還請求、特許無効審判請求、および住民訴訟（地方自治法第242条の2）へ移行します。
 
@@ -106,6 +106,6 @@
 
 - **権利者（Licensor）:** 一般社団法人JIN-ORDER（法人番号：`7020005017485`）  
 - **事前有償アセスメント覚書雛形:** [JIN_ASSESSMENT_AGREEMENT_TEMPLATE.md](../../JIN_ASSESSMENT_AGREEMENT_TEMPLATE.md)  
-- **基本ライセンス規約（V8.4-B Rev. 2026.11.22）:** [LICENSE.md](../../LICENSE.md)  
+- **基本ライセンス規約（V8.4-B Rev. 2026.12.19）:** [LICENSE.md](../../LICENSE.md)  
 - **利権簒奪・代理利用・無断仕様化 告発窓口:** [audit_report.md (監査通報Issueテンプレート)](../../.github/ISSUE_TEMPLATE/audit_report.md)  
 - **協議・相談窓口（CFO専決デスク）:** `jin.reparation.cfo@gmail.com`
