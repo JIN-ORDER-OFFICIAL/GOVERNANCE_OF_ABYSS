@@ -1,4 +1,4 @@
-# ⚖️ JIN-ORDER Dual License V8.4-B (Rev. 2026.11.22 / Canonical Substrate Zero, Anti-Compute Enclave, Anti-Proxy & Anti-Laundering Edition)
+# ⚖️ JIN-ORDER Dual License V8.4-B (Rev. 2026.12.19 / Canonical Substrate Zero, Anti-Compute Enclave, Anti-Proxy & Anti-Laundering Edition)
 ### 一般社団法人JIN-ORDER 基本ライセンス規約（法人格確定・基盤層ゼロ・反計算租界・反個人名義代理利用＆仕様書ロンダリング統合版）
 
 - **権利者（Licensor）:** 一般社団法人JIN-ORDER（General Incorporated Association JIN-ORDER）
@@ -6,7 +6,7 @@
 - **主たる事務所（Registered Office）:** 神奈川県横浜市神奈川区西寺尾2丁目7番7号（2-7-7 Nishiterao, Kanagawa-ku, Yokohama, Kanagawa, Japan）
 - **知財・ライセンス専決窓口（CFO Desk）:** `jin.reparation.cfo@gmail.com`
 
-一般社団法人JIN-ORDER（以下「当法人」）が公開する全リポジトリ、設計仕様書（`SPEC-000`〜`SPEC-040`、`SPEC-088`、`SPEC-999`、`JIN-SPEC-2026-001`〜`005`、`JIN-DOC-SPACE` 等）、工学図面、数値基準（GSI 2.0等）、シビル・インフラ共生モデル、医療・バイオプロトコル、都市動脈交通・自治体統治モデル、および付随するドキュメント（以下「本資産」）の利用・準用・引用に関しては、本規約が適用されます。
+一般社団法人JIN-ORDER（以下「当法人」）が公開する全リポジトリ、設計仕様書（`SPEC-000`〜`SPEC-041`、`SPEC-088`、`SPEC-999`、`JIN-SPEC-2026-001`〜`005`、`JIN-SPEC-GEO-041`、`JIN-DOC-SPACE` 等）、工学図面、数値基準（GSI 2.0等）、シビル・インフラ共生モデル、医療・バイオプロトコル、都市動脈交通・自治体統治モデル、および付随するドキュメント（以下「本資産」）の利用・準用・引用に関しては、本規約が適用されます。
 
 ---
 
@@ -55,7 +55,7 @@
    前項に該当する代理利用または「個人の独自技術」への偽装が認められた場合、当該利用は当初より Tier A の適用対象外（無許諾の Tier B 利用かつ重大なライセンス違反）とみなされ、個人名義の実行者および実質的受益者である行政機関・企業双方に対し、第6条に基づく権利行使・事実公表の対象とします。
 
 ## 第4条（先行技術の主張及び特許独占の排除）
-本リポジトリおよび付随する多重世界台帳（**国連WIPO GREEN登録全34技術群 IDs: 179871〜180061**、`SPEC-039`・`SPEC-040` 公知仕様、CERN Zenodo国際DOI: `10.5281/zenodo.24044425` / Concept DOI: `10.5281/zenodo.22958158`、Software Heritage、Wayback Machine、Archive.today）に公開・記録された全内容は、特許法第29条第1項第3号に規定される「公然と知られた先行技術（Prior Art）」として主張します。本資産に基づく技術や概念（拡張電力グリッド飽和指数 GSI 2.0、多用途共同溝・下水熱ZLD循環、20W代謝的自己冷却、耐タンパー性市民計算ノード JIN-Node、生体主権証明 PoII、暗所・菌類共生型閉鎖生態系 SPEC-040 等を含む）を、第三者（個人名義を装った行政・企業関係者を含む）が独占的に特許出願・実用新案登録・意匠登録した場合、当法人は特許庁への情報提供（刊行物提出）および特許無効審判請求を行います。
+本リポジトリおよび付随する多重世界台帳（**全44大正典仕様書 `SPEC-000`〜`SPEC-041`、CERN Zenodo国際DOI: `10.5281/zenodo.24758934` / Concept DOI: `10.5281/zenodo.22958158`、Software Heritage、Wayback Machine、Archive.today**）に公開・記録された全内容は、特許法第29条第1項第3号に規定される「公然と知られた先行技術（Prior Art）」として主張します。本資産に基づく技術や概念（拡張電力グリッド飽和指数 GSI 2.0、多用途共同溝・下水熱ZLD循環、20W代謝的自己冷却、耐タンパー性市民計算ノード JIN-Node、生体主権証明 PoII、暗所・菌類共生型閉鎖生態系 SPEC-040、地殻調和型・刺激天然水素リアクター＆CO2鉱物固定統合プロトコル JIN-SPEC-GEO-041 等を含む）を、第三者（個人名義を装った行政・企業関係者を含む）が独占的に特許出願・実用新案登録・意匠登録した場合、当法人は特許庁への情報提供（刊行物提出）および特許無効審判請求を行います。
 
 ## 第5条（絶対禁止事項）
 本資産を以下の用途に供することを固く禁止します。違反が認められた場合、本資産に関する利用許諾は催告なしに即時かつ永久に失効します。
@@ -73,7 +73,7 @@
 7. **官民利益相反および公金中抜き（JIN-SPEC-2026-002違反）：**  
    行政幹部やインフラ政策決定者が、事業受託企業・推進民間団体の役員を兼任（職務専念義務免除等の形式的迂回を含む）し、国際フォーラムや外郭団体を介して公金を還流・中抜きさせる行為
 8. **政策盗用および仕様書ロンダリング：**  
-   本資産の工学的・法制的着想（GSI 2.0数理モデル、多用途共同溝・下水熱ZLD循環、管内マイクロ水力、非開削推進・RC-40循環、ジオポリマー自給、等積台帳、自治体エネルギー防衛条例、暗所菌類共生アーキテクチャ等）を無断で剽窃・トレースし、自らの独自策定・受託実績として公金受領または政策発表を行う行為
+   本資産の工学的・法制的着想（GSI 2.0数理モデル、多用途共同溝・下水熱ZLD循環、管内マイクロ水力、非開削推進・RC-40循環、ジオポリマー自給、等積台帳、自治体エネルギー防衛条例、暗所菌類共生アーキテクチャ、刺激天然水素＆鉱物CCSプロトコル等）を無断で剽窃・トレースし、自らの独自策定・受託実績として公金受領または政策発表を行う行為
 9. **胞子型・自己複製エッジAI（Spore AI）の拡散および人的シャドー搾取網（Wetware Arbitrage）への利用：**  
    一般家庭の民生IoT機器や地域エッジ端末へ無断で自己複製・潜伏して計算資源を窃取する自律型ボット（Spore AI）の展開、およびIT身元偽装・強制労働による外貨略奪網への利用
 10. **基盤層ゼロ（Substrate Zero）の侵害および合成配給檻の強制：**  
@@ -96,7 +96,7 @@
 **IP Administration Contact:** `jin.reparation.cfo@gmail.com`  
 **Assessment Agreement Template:** [JIN_ASSESSMENT_AGREEMENT_TEMPLATE.md](./JIN_ASSESSMENT_AGREEMENT_TEMPLATE.md)  
 
-**Related Specifications & Charters (V8.3 / V8.4-B Rev. 2026.11.22 Canon):**  
+**Related Specifications & Charters (V8.3 / V8.4-B Rev. 2026.12.19 Canon):**  
 - Grand Unified Manifesto: [MANIFESTO.md](./MANIFESTO.md)  
 - Global Geopolitical & Substrate Zero Doctrine: [docs/GLOBAL_ASI_HEGEMONY_MAP_V8.3.md](./docs/GLOBAL_ASI_HEGEMONY_MAP_V8.3.md)  
 - Municipal Energy Defense & Civil Infrastructure Ordinance: [docs/MUNICIPAL_ENERGY_DEFENSE_ORDINANCE_2026.md](./docs/MUNICIPAL_ENERGY_DEFENSE_ORDINANCE_2026.md)  
@@ -106,6 +106,7 @@
 - Level-0 Integrated Habitat Protocol: [specs/JIN-SPEC-2026-003.md](./specs/JIN-SPEC-2026-003.md)  
 - Level-0 Material Sovereignty Protocol: [specs/JIN_CRITICAL_MINERAL_CIRCULARITY_SPEC.md](./specs/JIN_CRITICAL_MINERAL_CIRCULARITY_SPEC.md)  
 - Level-0 AI Safety Hardware Kill-Switch: [specs/JIN_AI_SAFETY_OVERRIDE_PROTOCOL.md](./specs/JIN_AI_SAFETY_OVERRIDE_PROTOCOL.md)  
+- Sovereign Geo-Hydrogen & Mineral-CCS Symbiosis Reactor: [specs/JIN-SPEC-GEO-041.md](./specs/JIN-SPEC-GEO-041.md)  
 - Strategic Blueprint 2026 Autumn: [docs/JIN-STRAT-UPD-2026-002.md](./docs/JIN-STRAT-UPD-2026-002.md)  
 - Physical Anchor Protocol: [docs/SPEC-004_PHYSICAL_ANCHOR_PROTOCOL.md](./docs/SPEC-004_PHYSICAL_ANCHOR_PROTOCOL.md)  
 - Cross-Border Neutrality Protocol: [docs/SPEC-005_CROSS_BORDER_NEUTRALITY_PROTOCOL.md](./docs/SPEC-005_CROSS_BORDER_NEUTRALITY_PROTOCOL.md)  
