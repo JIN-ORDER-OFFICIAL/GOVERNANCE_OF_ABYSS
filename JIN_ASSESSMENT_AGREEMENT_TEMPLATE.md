@@ -1,6 +1,6 @@
 ### ⚠️ JIN-ORDER RESTRICTED DATA
 
-**このファイルは [JIN-ORDER Dual License V8.4-B (Rev. 2026.12.03 / V13.9 Canonical Substrate Zero, Anti-Compute Enclave, Anti-Proxy & Anti-Laundering Edition)](./LICENSE.md) によって保護されています。**
+**このファイルは [JIN-ORDER Dual License V8.4-B (Rev. 2026.12.19 / V13.9 Canonical Substrate Zero, Anti-Compute Enclave, Anti-Proxy & Anti-Laundering Edition)](./LICENSE.md) によって保護されています。**
 
 **無断転用、個人利用を装った政府・自治体・企業による代理利用（名義借り・業務転用）、受託コンサルタントによる仕様書ロンダリング、机上の空論による改ざんを固く禁じます。**
 
@@ -42,7 +42,7 @@
 
 ## 第4条（知的財産の厳格な帰属および事後出願の禁止）
 1. 本プロトコル群、仕様書、図面、数値基準、身体知ノウハウ、およびアセスメント協議の過程で甲が開示した一切の情報に関する著作権、特許権、実用新案権、意匠権、その他の知的財産権は、すべて甲（一般社団法人JIN-ORDER）に排他的に留保される。  
-   また、本プロトコル群は国連WIPO GREEN登録（全34先端技術群 IDs: `179871`〜`180061`）、`SPEC-039`・`SPEC-040`・`JIN-SPEC-GEO-041` 公知仕様、および CERN Zenodo（最新DOI: `10.5281/zenodo.24758934` / Concept DOI: `10.5281/zenodo.22958158`）等により確定公知された先行技術（Prior Art）を構成する。
+   また、本プロトコル群は全44大正典仕様書（`SPEC-000`〜`SPEC-041` / `JIN-SPEC-GEO-041` 等）として、CERN Zenodo（最新DOI: `10.5281/zenodo.24758934` / Concept DOI: `10.5281/zenodo.22958158`）、Software Heritage（ユネスコ公認デジタル遺産台帳）、Wayback Machine、および Archive.today により確定公知された先行技術（Prior Art）を構成する。
 2. 乙は、甲から開示された知見を基礎として、いかなる国または地域においても、自らまたは第三者（乙の職員・研究員・受託業者・外部協力者の個人名義を含む）を通じて特許出願、実用新案登録出願、意匠登録出願、または商標登録出願を行ってはならない。
 
 ## 第5条（アイデア・ロンダリング、代理利用および目的外使用の厳禁）
@@ -95,7 +95,7 @@
 
 ### 3. 特命随意契約・公会計および公益還元に関する運用規定
 1. **初期アセスメント費用の充当特例：** 乙が本覚書に基づく初期適合性アセスメント完了後、6か月以内に Tier B-1 以上の本ライセンス契約を正規締結した場合、CFOの裁量により、支払済みの初期アセスメント費用（110万円）の全額または一部をイニシャル導入ライセンス料へ充当することができる。
-2. **特命随意契約（プロポーザル含む）のエビデンス提供：** 自治体・公的機関が地方自治法施行令第167条の2第1項第2号（「その性質又は目的が競争入札に適しないもの」）に基づく特命随意契約を締結するにあたり、甲は一般社団法人JIN-ORDERの公的法人番号（`7020005017485`）、国連WIPO GREEN登録実績（全34技術群 IDs: `179871`〜`180061`）、国連UNPP登録（ID: `64636`）、および CERN Zenodo 永久DOI（`10.5281/zenodo.24758934`）に係る技術独占性・独自性証明資料を提供する。
+2. **特命随意契約（プロポーザル含む）のエビデンス提供：** 自治体・公的機関が地方自治法施行令第167条の2第1項第2号（「その性質又は目的が競争入札に適しないもの」）に基づく特命随意契約を締結するにあたり、甲は一般社団法人JIN-ORDERの公的法人番号（`7020005017485`）、CERN Zenodo 国際永久DOI（`10.5281/zenodo.24758934` / Concept DOI: `10.5281/zenodo.22958158`）、Software Heritage デジタル遺産アーカイブ、および国連UNPP登録（ID: `64636`）に係る技術独自性・先行技術証明資料を提供する。
 3. **市民還元・基盤層ゼロ優遇枠（Civic Rebate）：** 乙が導入事業において、①市民生活インフラ料金（水道・電気等）の抑制、②地元中小工務店・熟練職人の直接起用（中抜き排除）、および③せせらぎ緑道・自然水源等の「基盤層ゼロ（Substrate Zero）」保全を契約上確約し遵守する場合、CFOの査定により標準料率から **最大20%の公益減免** を適用することができる。
 4. **無断流用・仕様書ロンダリング時の制裁対比：** 正規に Tier B ライセンスを締結した場合の料率は上記のとおり **総事業費の2%〜10%水準（または上記従量単価）** であるのに対し、事前承諾なく無断流用・個人名義による代理利用・仕様書ロンダリングを行った場合は、第6条に基づき **「総事業費の30%または金 30,000,000 円の高い方」の懲罰的違約金** が即時適用される。
 
@@ -127,7 +127,7 @@ The Preliminary Feasibility Assessment delivered by Party A shall be strictly li
 
 ## Article 4 (Strict Intellectual Property Ownership & Prohibition of Subsequent Filings)
 1. All copyrights, patents, utility models, design rights, technical specifications, diagrams, numerical guardrails, tacit field know-how, and information disclosed during this assessment remain the exclusive property of Party A (**General Incorporated Association JIN-ORDER**).  
-   The Protocols constitute globally established **Prior Art** registered across **WIPO GREEN** (34 verified sustainable technologies, IDs `179871`–`180061`), ratified open prior art specifications (`SPEC-039`, `SPEC-040`, `JIN-SPEC-GEO-041`), and **CERN Zenodo** (Latest Release DOI: `10.5281/zenodo.24758934` / Concept DOI: `10.5281/zenodo.22958158`).
+   The Protocols (44 canonical specifications, `SPEC-000` through `SPEC-041` / `JIN-SPEC-GEO-041`) constitute globally established **Prior Art** permanently archived across **CERN Zenodo** (Latest Release DOI: `10.5281/zenodo.24758934` / Concept DOI: `10.5281/zenodo.22958158`), **Software Heritage** (UNESCO-backed universal source code archive), the **Internet Archive (Wayback Machine)**, and **Archive.today**.
 2. Party B shall not, in any jurisdiction worldwide, directly or indirectly (including through personal filings by its officers, staff, researchers, contractors, or external collaborators), file any patent, utility model, industrial design, or trademark application derived from or substantially incorporating Party A's disclosed specifications or know-how.
 
 ## Article 5 (Strict Prohibition of Specification Laundering, Proxy Use & Unauthorized Disclosure)
@@ -141,7 +141,7 @@ In the event Party B breaches Article 4 or Article 5 through unauthorized approp
 - **Thirty percent (30%) of the Total Project / Construction Cost** of the infringing project or procurement; **OR**
 - **JPY 30,000,000 (approx. USD $200,000)**.
 
-If Party A's actual damages exceed the liquidated sum, Party A retains full right to claim excess damages, seek injunctive relief, initiate patent invalidation proceedings based on WIPO GREEN / CERN Zenodo prior art records, and publicly disclose the compliance breach.
+If Party A's actual damages exceed the liquidated sum, Party A retains full right to claim excess damages, seek injunctive relief, initiate patent invalidation proceedings based on CERN Zenodo / Software Heritage / Wayback Machine prior art records, and publicly disclose the compliance breach.
 
 ## Article 7 (Governing Law and Exclusive Jurisdiction)
 This Agreement shall be governed by and construed in accordance with the laws of Japan. The **Yokohama District Court** shall have exclusive jurisdiction as the court of first instance over any dispute arising out of or relating to this Agreement.
@@ -182,7 +182,7 @@ For commercial energy, resource, and industrial plants, quarterly running royalt
 
 ### 3. Operational Provisions, Sole-Source Procurement & Civic Rebate
 1. **Credit of Assessment Fee:** If Party B executes a definitive Tier B-1 or higher License Agreement within six (6) months of completing the Preliminary Feasibility Assessment, Party A's CFO may credit up to 100% of the paid Assessment Fee (JPY 1.1M / USD $7,500) toward the Initial Licensing Fee.
-2. **Sole-Source Procurement Documentation:** To support sole-source / direct-award procurement by public authorities (e.g., under Local Autonomy Act Enforcement Order Art. 167-2(1)(ii) in Japan or equivalent international public procurement rules), Party A supplies formal proof of unique technical proprietorship backed by Corporate No. `7020005017485`, WIPO GREEN registrations (34 technologies, IDs `179871`–`180061`), UN Partner Portal verification (ID `64636`), and CERN Zenodo DOI `10.5281/zenodo.24758934`.
+2. **Sole-Source Procurement Documentation:** To support sole-source / direct-award procurement by public authorities (e.g., under Local Autonomy Act Enforcement Order Art. 167-2(1)(ii) in Japan or equivalent international public procurement rules), Party A supplies formal proof of unique technical proprietorship and prior art backed by Corporate No. `7020005017485`, CERN Zenodo DOI `10.5281/zenodo.24758934` (Concept DOI `10.5281/zenodo.22958158`), Software Heritage preservation records, and UN Partner Portal verification (ID `64636`).
 3. **Civic & Substrate Zero Rebate (Up to 20% Discount):** Where Party B contractually commits to (i) suppressing citizen utility rates (water/power), (ii) directly engaging local SMEs and skilled artisans without intermediary margin extraction, and (iii) preserving *Substrate Zero* (living soil, natural aquifers, greenways), Party A's CFO may grant a **Civic Rebate of up to 20%** off standard Tier B rates.
 4. **Compliance vs. Infringement Contrast:** Authorized Tier B licensing operates at **2%–10% of CapEx (or unit royalties above)**, whereas unauthorized appropriation, Proxy Laundering, or Specification Laundering triggers immediate liquidated damages of **30% of Total Project Cost or JPY 30,000,000 (approx. USD $200,000), whichever is higher**, under Article 6.
 
