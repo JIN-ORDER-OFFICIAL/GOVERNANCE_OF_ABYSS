@@ -129,7 +129,7 @@
     <img src="./assets/4_bioretention.jpg" width="100%" alt="都市型バイオリーテンション（レインガーデン）・流域治水グリーンインフラ実装イメージ" style="border-radius: 12px; box-shadow: 0 8px 24px rgba(0,220,150,0.22);" />
   </a>
   <p><b>🌿 【自然を活用した解決策（NbS）＆ 流域治水・水脈防衛】<a href="./JIN_WATER_INFRASTRUCTURE.md">都市型バイオリーテンション・雨水浸透浄化 ＆ JIN-OS 水理・インフラ統合モデル</a></b><br>
-  <sub>道路・街区からの雨水流出を一時貯留し、植生・改良土壌・濾過層を通じて汚染物質を浄化しながら地下帯水層へ還元するグリーンインフラ（NbS）実装景観。JIN-OS V13.9 は公園地下調整池（<code>SPEC-012</code>）・農地水理（<code>SPEC-006</code>）・非開削管路更生（<code>SPEC-004</code>）・沿岸生体防潮（<code>SPEC-034</code>）・原位置PFAS無毒化（<code>SPEC-031</code>）を一貫接続。</sub></p>
+  <sub>道路・街区からの雨水流出を一時貯留し、植生・改良土壌・濾過層を通じて汚染物質を浄化しながら地下帯水層へ還元するグリーンインフラ（NbS）実装景観。JIN-OS V14.0 は公園地下調整池（<code>SPEC-012</code>）・農地水理（<code>SPEC-006</code>）・非開削管路更生（<code>SPEC-004</code>）・沿岸生体防潮（<code>SPEC-034</code>）・原位置PFAS無毒化（<code>SPEC-031</code>）を一貫接続。</sub></p>
 </div>
 
 一般社団法人JIN-ORDER（法人番号：`7020005017485`）が標準化する社会インフラ統合仕様群 **「JIN-OS（V13.9 Canonical Winter LTS）」** は、2026年12月のアブダビ開催**「2026年国連水会議」**（日本政府がテーマ別対話「地球のための水（Water for Planet）」の共同議長を担当）における国際アジェンダ、および国土交通省が推進する**「流域治水」「グリーンインフラ推進戦略（自然を活用した解決策：NbS）」**の重点政策テーマと高い技術的整合性を有しています。
@@ -537,7 +537,7 @@
 ---
 
 ## ⚡ JIN-ORDER ADVANCED TECHNOLOGY CATALOG (抜粋)  
-全44大技術体系の詳細は [44大技術体系カタログ（TECHNOLOGY_CATALOG.md）](./TECHNOLOGY_CATALOG.md) を参照。
+全42大技術体系の詳細は [42大技術体系カタログ（TECHNOLOGY_CATALOG.md）](./TECHNOLOGY_CATALOG.md) を参照。
 
 1. **生体臓器分散型コンピューティング＆身体主権防衛** `[Level 3]`：20W代謝模倣チップレット、侵襲的サイボーグ化の拒絶。
 2. **ジン・ドラゴン鉱石と次世代三位一体エネルギーマトリクス V3** `[Level 3]`：ペロブスカイト光半導体×DCN動的自己修復・リン酸エステル化CNF全固体Jin-Battery×海水由来NCOナトリウム・クロム酸化物正極＆両面アルミ箔集電体定置蓄電×木質100%アモルセル®宇宙級ガスバリア封止×和紙技術RO膜支持体オンサイト水循環直流（DC）直結キオスク（V2R/V2W）。
